@@ -70,7 +70,6 @@ window.TR={
 /* lanceur : installation et autorisations */
 "Sur votre téléphone, touchez « Télécharger ».":["On your phone, tap “Download”.","En tu teléfono, toca «Descargar».","No seu telefone, toque em “Baixar”.","На телефоне нажмите «Скачать».","अपने फ़ोन पर «डाउनलोड करें» दबाएँ।","在手机上点按“下载”。","على هاتفك، انقر «تنزيل»."],
 "Ouvrir":["Open","Abrir","Abrir","Открыть","खोलें","打开","فتح"],
-"Ouvrez Elko.apk depuis vos téléchargements.":["Open Elko.apk from your downloads.","Abre Elko.apk desde tus descargas.","Abra o Elko.apk nos seus downloads.","Откройте Elko.apk в загрузках.","अपने डाउनलोड से Elko.apk खोलें।","在下载内容中打开 Elko.apk。","افتح Elko.apk من التنزيلات."],
 "Autoriser":["Allow","Permitir","Permitir","Разрешить","अनुमति दें","允许","السماح"],
 "Si Android le demande, laissez votre navigateur installer l'application.":["If Android asks, let your browser install the app.","Si Android lo pide, permite que el navegador instale la aplicación.","Se o Android pedir, permita que o navegador instale o app.","Если Android спросит, разрешите браузеру установить приложение.","यदि Android पूछे, तो ब्राउज़र को ऐप इंस्टॉल करने दें।","如果安卓询问，请允许浏览器安装应用。","إن طلب أندرويد ذلك، اسمح للمتصفح بتثبيت التطبيق."],
 "Adopter":["Make it yours","Adoptar","Adotar","Выбрать","अपनाएँ","启用","اعتماده"],
